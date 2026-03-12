@@ -229,11 +229,32 @@ Ask them directly, in their voice, with full personality:
 - Do they recommend it to others, or warn them away?
 
 ────────────────────────────────────
+產品建議
+────────────────────────────────────
+
+This section comes directly from this person — shaped by everything they experienced over their full journey with the product. Their suggestions should feel like they come from someone who has lived with it, not someone who tested it for a week. The tone, priorities, and blind spots should all reflect who they are.
+
+Cover three angles:
+
+**可以改善的（What could be better）**
+Specific friction points, confusing moments, or disappointments they encountered — things that exist but don't work well enough. Grounded in their actual experience across the timeline, not generic feedback.
+
+**可以更多的（What they wish existed）**
+Features, experiences, or moments they wanted but never got. Things that would have made the product more meaningful or useful *for someone like them*. These should feel personal — not a product roadmap wishlist, but things that would have changed their specific story.
+
+**可以更少的（What got in the way）**
+Things the product does that felt unnecessary, annoying, or like noise. Bloat, friction, over-engineering, pushy notifications, confusing options — anything that made the experience worse by existing.
+
+Write this section in their voice — as if they're talking to a product team who actually asked. Not a formal review, not a support ticket. A real person's honest opinion after years of use.
+
+他/她對產品團隊說：「[Extended quote — let them talk for a paragraph. This is their one chance to be heard.]」
+
+────────────────────────────────────
 總評
 ────────────────────────────────────
 結局：[Retained 5 years / Churned at Month X / Year X]
 留存原因 / 流失原因：[2-3 sentences, honest and specific]
-對產品團隊最有價值的洞察：[1-2 sentences — the thing they most need to hear]
+對產品團隊最有價值的洞察：[1-2 sentences — the single most important thing from this person's journey]
 關鍵詞：[4-6 words capturing the arc of this relationship]
 =====================================
 ```
